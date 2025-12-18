@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>28_jpg.rf.a0c837acc164fe33f62c476afd2b31a7.jpg</filename>
+	<path>28_jpg.rf.a0c837acc164fe33f62c476afd2b31a7.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>QR28</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>50</xmin>
+			<xmax>368</xmax>
+			<ymin>49</ymin>
+			<ymax>369</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

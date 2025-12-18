@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>PICT0021_JPG.rf.135234c4b6016c7ae2499fa375b37277.jpg</filename>
+	<path>PICT0021_JPG.rf.135234c4b6016c7ae2499fa375b37277.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>barcode</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>27</xmin>
+			<xmax>415</xmax>
+			<ymin>118</ymin>
+			<ymax>431</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>

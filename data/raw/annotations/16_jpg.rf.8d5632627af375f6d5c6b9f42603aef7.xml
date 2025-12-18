@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>16_jpg.rf.8d5632627af375f6d5c6b9f42603aef7.jpg</filename>
+	<path>16_jpg.rf.8d5632627af375f6d5c6b9f42603aef7.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>416</width>
+		<height>416</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>QR16</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>49</xmin>
+			<xmax>368</xmax>
+			<ymin>50</ymin>
+			<ymax>368</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>
